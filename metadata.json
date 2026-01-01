@@ -1,0 +1,8 @@
+{
+  "name": "AI Yellow Studio part 2",
+  "description": "An all-in-one AI design platform featuring prompt engineering, image generation, product photography, educational games, and social media analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
